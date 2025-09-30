@@ -8,7 +8,7 @@ readme = "README.md"
 [tool.poetry.dependencies]
 python = ">=3.11.6,<3.12"
 autogenstudio = "^0.0.27a0"
-litellm = {extras = ["proxy"], version = "^1.17.13"}
+litellm = {extras = ["proxy"], version = "^1.61.15"}
 
 [virtualenvs]
 in-project = true
